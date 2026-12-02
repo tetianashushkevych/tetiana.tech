@@ -1,6 +1,6 @@
 # CuteCat public launch
 
-The homepage CuteCat navigation item is intentionally hidden until the public App Store release. Keep the existing hello@tetiana.tech contact.
+Public App Store release verified on 2 December 2026. The homepage CuteCat navigation is visible. Keep the existing hello@tetiana.tech contact.
 
 Apple app ID recorded for CuteCat: Purr & Sleep: `6837950809`. On 2026-11-23 the App Store URL returned HTTP 404 and Apple lookup returned no result in the US and Ukraine. No public TestFlight invite URL has been supplied. Do not use another similarly named app.
 
@@ -42,3 +42,11 @@ Still required for the App Store screenshot pack: native build 31 captures of th
 new circular companion picker, Sound with timer, and an included companion. The
 GitHub simulator jobs for this commit failed before running any steps and produced
 no artifacts. Do not relabel older captures or generate replacement UI.
+
+## Public release verified - 2 December 2026
+
+- Official Apple product page returns HTTP 200 and lists CuteCat: Purr & Sleep by Tetiana Hryshchenko as free with in-app purchases, with no pre-order notice.
+- US and Ukraine Apple lookup both return trackId `6837950809`, the exact title and seller, version `1.0`, and release date `2026-12-01T08:00:00Z`.
+- Verified download URL: https://apps.apple.com/app/id6837950809
+- Restored homepage navigation and linked both landing-page download buttons. Updated release status, download/device FAQs and description metadata. Apple confirms iOS 26.0 or later.
+- Preserved companion artwork labels, emotional positioning, styling, contact address and legal pages.
